@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-01-01",
+  "opening_cash": "10",
+  "buckets": [
+    {
+      "end": "2026-06-30",
+      "required_cash": "50"
+    },
+    {
+      "end": "2026-12-31",
+      "required_cash": "40"
+    }
+  ],
+  "holdings": [
+    {
+      "id": "A",
+      "maturity": "2026-06-30",
+      "principal": "50",
+      "coupons": [
+        {
+          "date": "2026-06-30",
+          "amount": "5"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "maturity": "2027-01-01",
+      "principal": "100",
+      "coupons": [
+        {
+          "date": "2026-12-31",
+          "amount": "4"
+        }
+      ]
+    }
+  ]
+}
